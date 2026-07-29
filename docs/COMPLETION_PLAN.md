@@ -73,5 +73,6 @@ Updated: 2026-07-29
 * Dependencies: RP-005.
 * Acceptance: clean `main` matches `origin/main`.
 * Verification: `git status -sb`; `git rev-parse main origin/main`.
-* Status: IN_PROGRESS
-* Commit: pending.
+* Status: COMPLETED
+* Commit: `502bdce` plus the GitHub-sync status documentation commit.
+* Result: remote fetch and push succeeded after one transient DNS failure.

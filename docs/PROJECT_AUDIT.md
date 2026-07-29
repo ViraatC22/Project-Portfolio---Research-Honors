@@ -119,4 +119,4 @@ analysis pipeline. This recovery verifies the software representation, not the
 scientific derivation of those numbers.
 
 The first remote fetch attempt failed because DNS could not resolve
-`github.com`; it should be retried before push.
+`github.com`. A retry succeeded, and the completed branch was pushed.
