@@ -63,8 +63,8 @@ the recovery did not introduce an arbitrary competing lock format.
 
 No hard-coded credential, external API client, upload surface, database, or
 personal-data collection was found. The HTML passed to Streamlit is
-repository-authored presentation content. A working-tree secret-pattern scan is
-required before commit.
+repository-authored presentation content. Working-tree and staged secret-pattern
+scans completed without a match before the implementation commit.
 
 ## 9. Testing gaps
 

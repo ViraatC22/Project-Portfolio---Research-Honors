@@ -13,7 +13,7 @@ Updated: 2026-07-29
   ownership are documented.
 * Verification: `git status -sb`; source/README review.
 * Status: COMPLETED
-* Commit: pending implementation commit.
+* Commit: `05b2166`
 
 ## Milestone 1 — Runtime compatibility
 
@@ -27,7 +27,7 @@ Updated: 2026-07-29
   `use_container_width=`.
 * Verification: `python3 -m unittest discover -s tests -v`.
 * Status: COMPLETED
-* Commit: pending implementation commit.
+* Commit: `05b2166`
 
 ### RP-003 — Add full entrypoint smoke coverage
 
@@ -39,7 +39,7 @@ Updated: 2026-07-29
   API without exceptions.
 * Verification: `python3 -m unittest discover -s tests -v`.
 * Status: COMPLETED
-* Commit: pending implementation commit.
+* Commit: `05b2166`
 
 ### RP-004 — Add CI parity
 
@@ -50,7 +50,7 @@ Updated: 2026-07-29
   pushes and pull requests.
 * Verification: workflow/source comparison.
 * Status: COMPLETED
-* Commit: pending implementation commit.
+* Commit: `05b2166`
 
 ## Milestone 2 — Documentation and release
 
@@ -63,8 +63,8 @@ Updated: 2026-07-29
 * Dependencies: RP-002 through RP-004.
 * Acceptance: documented commands are exercised and limitations are explicit.
 * Verification: manual command/document comparison.
-* Status: IN_PROGRESS
-* Commit: pending.
+* Status: COMPLETED
+* Commit: `05b2166` plus the final handoff documentation commit.
 
 ### RP-006 — Commit and synchronize the verified branch
 
