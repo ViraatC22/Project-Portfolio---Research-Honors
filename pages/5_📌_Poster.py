@@ -39,7 +39,7 @@ with dl_col:
                 data=f.read(),
                 file_name="GSEF_Poster_2026.pdf",
                 mime="application/pdf",
-                use_container_width=True,
+                width="stretch",
             )
     else:
         st.info(
@@ -62,7 +62,7 @@ with info_col:
 # ---------- Page 1 ----------
 section("Page 1 — Procedure & Phases")
 if PAGE1_IMG.exists():
-    st.image(str(PAGE1_IMG), use_container_width=True)
+    st.image(str(PAGE1_IMG), width="stretch")
 else:
     st.markdown(
         """
@@ -120,7 +120,7 @@ st.markdown(
 # ---------- Page 2 ----------
 section("Page 2 — Hypotheses, Results & References")
 if PAGE2_IMG.exists():
-    st.image(str(PAGE2_IMG), use_container_width=True)
+    st.image(str(PAGE2_IMG), width="stretch")
 else:
     st.markdown(
         """

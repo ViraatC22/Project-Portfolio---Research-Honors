@@ -92,7 +92,7 @@ with gauge_col:
         margin=dict(l=10, r=10, t=40, b=10),
         font=dict(family="Inter, sans-serif", color=PALETTE["dark"]),
     )
-    st.plotly_chart(gauge, use_container_width=True)
+    st.plotly_chart(gauge, width="stretch")
 
 with radar_col:
     radar_metrics = [
@@ -145,7 +145,7 @@ with radar_col:
             y=0.98,
         ),
     )
-    st.plotly_chart(radar, use_container_width=True)
+    st.plotly_chart(radar, width="stretch")
 
 # ---------- Key chart: growth-rate sweep ----------
 section("Phase I — Optimization Trajectory")
@@ -178,7 +178,7 @@ with chart_col:
     )
     style_chart(fig_growth, title="Growth rate across NN-guided sweeps", height=340)
     fig_growth.update_layout(coloraxis_showscale=False)
-    st.plotly_chart(fig_growth, use_container_width=True)
+    st.plotly_chart(fig_growth, width="stretch")
 
 with status_col:
     st.markdown(
@@ -225,7 +225,7 @@ with cv_col:
     fig_seg.update_layout(
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1)
     )
-    st.plotly_chart(fig_seg, use_container_width=True)
+    st.plotly_chart(fig_seg, width="stretch")
 
 with vein_col:
     vein_df = pd.DataFrame(
@@ -263,7 +263,7 @@ with vein_col:
             font=dict(color=PALETTE["dark"], size=11),
         )
     )
-    st.plotly_chart(fig_vein, use_container_width=True)
+    st.plotly_chart(fig_vein, width="stretch")
 
 # ---------- Project summary cards ----------
 section("Project at a Glance")

@@ -57,7 +57,7 @@ fig = px.timeline(
 fig.update_yaxes(autorange="reversed", title="")
 style_chart(fig, title="Project schedule across phases", height=480)
 fig.update_layout(legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1))
-st.plotly_chart(fig, use_container_width=True)
+st.plotly_chart(fig, width="stretch")
 
 # ---------- Milestones ----------
 section("Key Milestones")

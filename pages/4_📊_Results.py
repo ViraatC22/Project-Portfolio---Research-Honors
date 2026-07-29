@@ -61,7 +61,7 @@ with score_col:
         margin=dict(l=10, r=10, t=20, b=10),
         font=dict(family="Inter, sans-serif", color=PALETTE["dark"]),
     )
-    st.plotly_chart(gauge, use_container_width=True)
+    st.plotly_chart(gauge, width="stretch")
 
 with summary_col:
     st.markdown(
@@ -134,7 +134,7 @@ radar.update_layout(
     showlegend=False,
     font=dict(family="Inter, sans-serif", color=PALETTE["dark"]),
 )
-st.plotly_chart(radar, use_container_width=True)
+st.plotly_chart(radar, width="stretch")
 
 # ---------- Phase I results ----------
 section("Phase I — Simulation Benchmarking")
@@ -184,7 +184,7 @@ fig_growth = px.bar(
 style_chart(fig_growth, title="Growth rate across NN-guided parameter sweeps", height=400)
 fig_growth.update_layout(coloraxis_showscale=False)
 fig_growth.update_xaxes(tickangle=-15)
-st.plotly_chart(fig_growth, use_container_width=True)
+st.plotly_chart(fig_growth, width="stretch")
 st.markdown(
     """
     <p class="muted" style="margin-top:-0.5rem;">
@@ -217,7 +217,7 @@ fig_seg = px.bar(
 )
 style_chart(fig_seg, title="Adaptive thresholding vs. Otsu — segmentation outputs", height=400)
 fig_seg.update_layout(legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1))
-st.plotly_chart(fig_seg, use_container_width=True)
+st.plotly_chart(fig_seg, width="stretch")
 
 # Vein morphology pie
 vein_df = pd.DataFrame(
@@ -257,7 +257,7 @@ with vein_col:
             font=dict(color=PALETTE["dark"], size=12),
         )
     )
-    st.plotly_chart(fig_vein, use_container_width=True)
+    st.plotly_chart(fig_vein, width="stretch")
 
 with narrative_col:
     st.markdown(
@@ -330,7 +330,7 @@ fig_time.update_layout(
 )
 for ann in fig_time.layout.annotations:
     ann.font = dict(color=PALETTE["dark"], size=13)
-st.plotly_chart(fig_time, use_container_width=True)
+st.plotly_chart(fig_time, width="stretch")
 
 # ---------- Conclusion ----------
 section("Verdict")
